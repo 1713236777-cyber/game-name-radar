@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-11-28T23:44:17.796Z",
+  "generatedAt": "2026-11-29T03:59:42.963Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2205,
+  "pendingSeo": 2199,
   "channelCounts": {
-    "pending": 568,
-    "online": 1627,
-    "wiki": 10
+    "pending": 550,
+    "wiki": 10,
+    "online": 1639
   },
   "fastClassCounts": {
-    "pending:pending": 568,
-    "online:pending": 1627,
-    "wiki:pending": 10
+    "pending:pending": 550,
+    "wiki:pending": 10,
+    "online:pending": 1639
   },
   "strategicCounts": {
-    "pending:0": 559,
-    "online:2": 621,
+    "pending:0": 543,
     "wiki:0": 3,
     "online:3": 7,
-    "online:1": 999,
+    "online:2": 620,
+    "online:1": 1012,
     "wiki:1": 7,
-    "pending:1": 9
+    "pending:1": 7
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1567
+      "count": 1585
     },
     {
       "id": "itch-newest-web",
-      "count": 1552
+      "count": 1571
     },
     {
       "id": "itch-new-feed",
-      "count": 1495
+      "count": 1513
     },
     {
       "id": "itch-new-popular-web",
-      "count": 610
+      "count": 607
     },
     {
       "id": "itch-popular",
-      "count": 610
+      "count": 607
     },
     {
       "id": "trends-rising-7d",
-      "count": 457
+      "count": 437
     },
     {
       "id": "trends-rising-30d",
-      "count": 308
+      "count": 287
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 201
+      "count": 196
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 178
+      "count": 166
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 160
+      "count": 156
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 93
+      "count": 90
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 92
+      "count": 79
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 68
+      "count": 64
     },
     {
       "id": "steam-latest-indie",
@@ -84,19 +84,11 @@
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 36
+      "count": 32
     },
     {
       "id": "newgrounds-top",
-      "count": 36
-    },
-    {
-      "id": "itch-featured-feed",
-      "count": 30
-    },
-    {
-      "id": "itch-featured",
-      "count": 30
+      "count": 32
     },
     {
       "id": "newgrounds-latest",
@@ -105,6 +97,14 @@
     {
       "id": "newgrounds-new",
       "count": 30
+    },
+    {
+      "id": "itch-featured-feed",
+      "count": 27
+    },
+    {
+      "id": "itch-featured",
+      "count": 27
     },
     {
       "id": "steam-popular-new",
@@ -275,26 +275,6 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "Of The World",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 12,
-      "strategicCount": 2,
-      "sourceCount": 6,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured",
-        "trends-rising-7d-itch-io",
-        "trends-rising-7d"
       ]
     },
     {
@@ -1121,6 +1101,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Debug the Monolith",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
