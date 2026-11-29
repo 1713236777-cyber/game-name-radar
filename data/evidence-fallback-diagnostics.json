@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-11-29T03:59:42.963Z",
+  "generatedAt": "2026-11-29T13:27:41.375Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2199,
+  "pendingSeo": 2198,
   "channelCounts": {
-    "pending": 550,
-    "wiki": 10,
-    "online": 1639
+    "pending": 531,
+    "online": 1659,
+    "wiki": 8
   },
   "fastClassCounts": {
-    "pending:pending": 550,
-    "wiki:pending": 10,
-    "online:pending": 1639
+    "pending:pending": 531,
+    "online:pending": 1659,
+    "wiki:pending": 8
   },
   "strategicCounts": {
-    "pending:0": 543,
-    "wiki:0": 3,
-    "online:3": 7,
+    "pending:0": 522,
+    "online:3": 8,
     "online:2": 620,
-    "online:1": 1012,
-    "wiki:1": 7,
-    "pending:1": 7
+    "wiki:0": 2,
+    "online:1": 1031,
+    "wiki:1": 6,
+    "pending:1": 9
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1585
+      "count": 1588
     },
     {
       "id": "itch-newest-web",
-      "count": 1571
+      "count": 1573
     },
     {
       "id": "itch-new-feed",
-      "count": 1513
+      "count": 1516
     },
     {
       "id": "itch-new-popular-web",
-      "count": 607
+      "count": 621
     },
     {
       "id": "itch-popular",
-      "count": 607
+      "count": 621
     },
     {
       "id": "trends-rising-7d",
-      "count": 437
+      "count": 411
     },
     {
       "id": "trends-rising-30d",
-      "count": 287
+      "count": 263
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 196
+      "count": 184
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 166
+      "count": 158
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 156
+      "count": 141
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 90
+      "count": 82
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 79
+      "count": 75
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 64
+      "count": 57
     },
     {
       "id": "steam-latest-indie",
@@ -84,11 +84,11 @@
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 32
+      "count": 35
     },
     {
       "id": "newgrounds-top",
-      "count": 32
+      "count": 35
     },
     {
       "id": "newgrounds-latest",
@@ -100,38 +100,58 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 27
+      "count": 29
     },
     {
       "id": "itch-featured",
-      "count": 27
+      "count": 29
     },
     {
       "id": "steam-popular-new",
-      "count": 17
+      "count": 16
     },
     {
       "id": "y8-new",
-      "count": 6
-    },
-    {
-      "id": "steam-top-wishlist",
-      "count": 4
+      "count": 7
     },
     {
       "id": "poki-new",
       "count": 4
     },
     {
-      "id": "lagged-new",
-      "count": 2
+      "id": "steam-top-wishlist",
+      "count": 3
     },
     {
       "id": "crazygames-new",
-      "count": 1
+      "count": 3
+    },
+    {
+      "id": "lagged-new",
+      "count": 2
     }
   ],
   "samples": [
+    {
+      "name": "Deep Digger",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 18,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 3,
+      "sourceCount": 6,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "crazygames-new"
+      ]
+    },
     {
       "name": "Sploob",
       "channel": "online",
@@ -1101,25 +1121,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Debug the Monolith",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
