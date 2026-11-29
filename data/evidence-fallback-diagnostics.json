@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-11-29T13:27:41.375Z",
+  "generatedAt": "2026-11-29T21:29:21.223Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2198,
+  "pendingSeo": 2196,
   "channelCounts": {
-    "pending": 531,
-    "online": 1659,
-    "wiki": 8
+    "pending": 511,
+    "online": 1676,
+    "wiki": 9
   },
   "fastClassCounts": {
-    "pending:pending": 531,
-    "online:pending": 1659,
-    "wiki:pending": 8
+    "pending:pending": 511,
+    "online:pending": 1676,
+    "wiki:pending": 9
   },
   "strategicCounts": {
-    "pending:0": 522,
-    "online:3": 8,
-    "online:2": 620,
+    "pending:0": 502,
+    "online:3": 7,
+    "online:2": 621,
     "wiki:0": 2,
-    "online:1": 1031,
-    "wiki:1": 6,
+    "online:1": 1048,
+    "wiki:1": 7,
     "pending:1": 9
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1588
+      "count": 1609
     },
     {
       "id": "itch-newest-web",
-      "count": 1573
+      "count": 1590
     },
     {
       "id": "itch-new-feed",
-      "count": 1516
+      "count": 1537
     },
     {
       "id": "itch-new-popular-web",
-      "count": 621
+      "count": 622
     },
     {
       "id": "itch-popular",
-      "count": 621
+      "count": 622
     },
     {
       "id": "trends-rising-7d",
-      "count": 411
+      "count": 383
     },
     {
       "id": "trends-rising-30d",
-      "count": 263
+      "count": 238
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 184
+      "count": 172
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 158
+      "count": 148
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 141
+      "count": 131
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 82
+      "count": 76
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 75
+      "count": 65
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 57
+      "count": 51
     },
     {
       "id": "steam-latest-indie",
@@ -84,11 +84,19 @@
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 35
+      "count": 34
     },
     {
       "id": "newgrounds-top",
-      "count": 35
+      "count": 34
+    },
+    {
+      "id": "itch-featured-feed",
+      "count": 30
+    },
+    {
+      "id": "itch-featured",
+      "count": 30
     },
     {
       "id": "newgrounds-latest",
@@ -99,16 +107,8 @@
       "count": 30
     },
     {
-      "id": "itch-featured-feed",
-      "count": 29
-    },
-    {
-      "id": "itch-featured",
-      "count": 29
-    },
-    {
       "id": "steam-popular-new",
-      "count": 16
+      "count": 17
     },
     {
       "id": "y8-new",
@@ -123,35 +123,15 @@
       "count": 3
     },
     {
-      "id": "crazygames-new",
-      "count": 3
-    },
-    {
       "id": "lagged-new",
       "count": 2
+    },
+    {
+      "id": "crazygames-new",
+      "count": 1
     }
   ],
   "samples": [
-    {
-      "name": "Deep Digger",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 18,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 3,
-      "sourceCount": 6,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "crazygames-new"
-      ]
-    },
     {
       "name": "Sploob",
       "channel": "online",
@@ -298,6 +278,24 @@
       ]
     },
     {
+      "name": "Pour Party",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "y8-new"
+      ]
+    },
+    {
       "name": "A Thousand Cloys",
       "channel": "online",
       "fastClass": "pending",
@@ -397,25 +395,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Bottle Flip: the Definitive Experience",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 4,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -752,6 +731,43 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "Of The World",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 12,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
+      ]
+    },
+    {
+      "name": "Bottle Flip: the Definitive Experience",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 4,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1102,25 +1118,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "smoke and mirrors tester",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
