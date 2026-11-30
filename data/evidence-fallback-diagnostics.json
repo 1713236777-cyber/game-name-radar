@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-11-30T02:59:22.084Z",
+  "generatedAt": "2026-11-30T13:47:44.991Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2203,
+  "pendingSeo": 2208,
   "channelCounts": {
-    "pending": 502,
-    "online": 1692,
-    "wiki": 9
+    "pending": 496,
+    "online": 1702,
+    "wiki": 10
   },
   "fastClassCounts": {
-    "pending:pending": 502,
-    "online:pending": 1692,
-    "wiki:pending": 9
+    "pending:pending": 496,
+    "online:pending": 1702,
+    "wiki:pending": 10
   },
   "strategicCounts": {
-    "pending:0": 493,
+    "pending:0": 487,
     "online:3": 7,
-    "online:2": 621,
+    "online:2": 622,
     "wiki:0": 2,
-    "online:1": 1064,
-    "wiki:1": 7,
+    "online:1": 1073,
+    "wiki:1": 8,
     "pending:1": 9
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1625
+      "count": 1637
     },
     {
       "id": "itch-newest-web",
-      "count": 1601
+      "count": 1621
     },
     {
       "id": "itch-new-feed",
-      "count": 1553
+      "count": 1565
     },
     {
       "id": "itch-new-popular-web",
-      "count": 628
+      "count": 615
     },
     {
       "id": "itch-popular",
-      "count": 628
+      "count": 615
     },
     {
       "id": "trends-rising-7d",
-      "count": 368
+      "count": 370
     },
     {
       "id": "trends-rising-30d",
-      "count": 221
+      "count": 223
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 165
+      "count": 166
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 145
+      "count": 146
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -72,7 +72,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 42
+      "count": 44
     },
     {
       "id": "steam-latest-indie",
@@ -84,11 +84,11 @@
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 34
+      "count": 38
     },
     {
       "id": "newgrounds-top",
-      "count": 34
+      "count": 38
     },
     {
       "id": "itch-featured-feed",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 17
+      "count": 18
     },
     {
       "id": "y8-new",
@@ -377,6 +377,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "NACRE",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1100,25 +1119,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "First Night",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
