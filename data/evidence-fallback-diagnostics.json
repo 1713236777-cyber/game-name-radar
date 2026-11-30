@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-11-29T21:29:21.223Z",
+  "generatedAt": "2026-11-30T02:59:22.084Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2196,
+  "pendingSeo": 2203,
   "channelCounts": {
-    "pending": 511,
-    "online": 1676,
+    "pending": 502,
+    "online": 1692,
     "wiki": 9
   },
   "fastClassCounts": {
-    "pending:pending": 511,
-    "online:pending": 1676,
+    "pending:pending": 502,
+    "online:pending": 1692,
     "wiki:pending": 9
   },
   "strategicCounts": {
-    "pending:0": 502,
+    "pending:0": 493,
     "online:3": 7,
     "online:2": 621,
     "wiki:0": 2,
-    "online:1": 1048,
+    "online:1": 1064,
     "wiki:1": 7,
     "pending:1": 9
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1609
+      "count": 1625
     },
     {
       "id": "itch-newest-web",
-      "count": 1590
+      "count": 1601
     },
     {
       "id": "itch-new-feed",
-      "count": 1537
+      "count": 1553
     },
     {
       "id": "itch-new-popular-web",
-      "count": 622
+      "count": 628
     },
     {
       "id": "itch-popular",
-      "count": 622
+      "count": 628
     },
     {
       "id": "trends-rising-7d",
-      "count": 383
+      "count": 368
     },
     {
       "id": "trends-rising-30d",
-      "count": 238
+      "count": 221
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 172
+      "count": 165
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 148
+      "count": 145
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 131
+      "count": 124
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 76
+      "count": 68
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 65
+      "count": 61
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 51
+      "count": 42
     },
     {
       "id": "steam-latest-indie",
@@ -112,7 +112,7 @@
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 6
     },
     {
       "id": "poki-new",
@@ -278,24 +278,6 @@
       ]
     },
     {
-      "name": "Pour Party",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "y8-new"
-      ]
-    },
-    {
       "name": "A Thousand Cloys",
       "channel": "online",
       "fastClass": "pending",
@@ -395,6 +377,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Living Library",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
