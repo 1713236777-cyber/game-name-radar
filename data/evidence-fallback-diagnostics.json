@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-11-30T13:47:44.991Z",
+  "generatedAt": "2026-12-01T04:17:33.987Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2208,
+  "pendingSeo": 2213,
   "channelCounts": {
-    "pending": 496,
-    "online": 1702,
-    "wiki": 10
+    "pending": 493,
+    "online": 1708,
+    "wiki": 12
   },
   "fastClassCounts": {
-    "pending:pending": 496,
-    "online:pending": 1702,
-    "wiki:pending": 10
+    "pending:pending": 493,
+    "online:pending": 1708,
+    "wiki:pending": 12
   },
   "strategicCounts": {
-    "pending:0": 487,
+    "pending:0": 484,
     "online:3": 7,
-    "online:2": 622,
+    "online:2": 624,
     "wiki:0": 2,
-    "online:1": 1073,
-    "wiki:1": 8,
+    "online:1": 1077,
+    "wiki:1": 10,
     "pending:1": 9
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1637
+      "count": 1653
     },
     {
       "id": "itch-newest-web",
-      "count": 1621
+      "count": 1637
     },
     {
       "id": "itch-new-feed",
-      "count": 1565
+      "count": 1581
     },
     {
       "id": "itch-new-popular-web",
-      "count": 615
+      "count": 610
     },
     {
       "id": "itch-popular",
-      "count": 615
+      "count": 610
     },
     {
       "id": "trends-rising-7d",
-      "count": 370
+      "count": 366
     },
     {
       "id": "trends-rising-30d",
-      "count": 223
+      "count": 221
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -60,11 +60,11 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 124
+      "count": 125
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 68
+      "count": 65
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -72,7 +72,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 44
+      "count": 41
     },
     {
       "id": "steam-latest-indie",
@@ -84,11 +84,11 @@
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 38
+      "count": 33
     },
     {
       "id": "newgrounds-top",
-      "count": 38
+      "count": 33
     },
     {
       "id": "itch-featured-feed",
@@ -108,11 +108,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 18
+      "count": 20
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 7
     },
     {
       "id": "poki-new",
@@ -124,7 +124,7 @@
     },
     {
       "id": "lagged-new",
-      "count": 2
+      "count": 3
     },
     {
       "id": "crazygames-new",
@@ -380,14 +380,14 @@
       ]
     },
     {
-      "name": "NACRE",
+      "name": "Tap — Pulse Workshop",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 17,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 5,
+      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -399,14 +399,14 @@
       ]
     },
     {
-      "name": "Living Library",
+      "name": "NACRE",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 17,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 0,
+      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -772,6 +772,25 @@
       ]
     },
     {
+      "name": "Living Library",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "Bottle Flip: the Definitive Experience",
       "channel": "online",
       "fastClass": "pending",
@@ -1100,25 +1119,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Idle Watt Machine",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
