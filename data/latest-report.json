@@ -1,23 +1,23 @@
 {
-  "scannedAt": "2026-12-01T22:51:17.105Z",
+  "scannedAt": "2026-12-02T18:15:42.245Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 319,
+  "totalAdded": 300,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 21
+      "added": 16
     },
     {
       "ok": true,
@@ -38,7 +38,7 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 18
+      "added": 2
     },
     {
       "ok": true,
@@ -80,14 +80,14 @@
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 3
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 50
+      "added": 53
     },
     {
       "ok": false,
@@ -99,102 +99,102 @@
       "ok": true,
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
-      "total": 81,
-      "added": 4
+      "total": 82,
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 11,
-      "added": 7
+      "total": 10,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 14,
-      "added": 4
+      "total": 15,
+      "added": 6
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 4,
-      "added": 3
+      "total": 10,
+      "added": 7
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 16,
-      "added": 4
+      "total": 17,
+      "added": 7
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 7,
-      "added": 6
+      "total": 6,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 9,
-      "added": 1
+      "total": 10,
+      "added": 2
     }
   ],
   "seoVerified": 25,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 362,
+  "fastPassedCount": 359,
   "fastWatchCount": 218,
-  "fastRejectedCount": 203,
+  "fastRejectedCount": 205,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
   "youtubeErrors": 0,
-  "trendsVerified": 0,
+  "trendsVerified": 8,
   "trendErrors": 0,
   "trendBatchRan": true,
   "trendQueueSize": 0,
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 598,
-  "trendEligibleCount": 237,
-  "trendPendingCount": 229,
-  "trendValidatedCount": 399,
+  "seoPassedCount": 599,
+  "trendEligibleCount": 236,
+  "trendPendingCount": 236,
+  "trendValidatedCount": 401,
   "risingCount": 3,
   "globalRisingCount": 0,
   "recommendationCounts": {
     "independent": 0,
     "test-now": 0,
     "page": 1,
-    "watch": 503,
+    "watch": 509,
     "reject": 0,
-    "pending": 2496,
+    "pending": 2490,
     "error": 0
   },
   "trendProvider": "serpapi",
   "trendProviderCounts": {
-    "serpapi": 399
+    "serpapi": 401
   },
   "serpApiConfigured": true,
   "serpApiUsage": {
     "enabled": true,
     "month": "2026-12",
-    "monthUsed": 8,
-    "day": "2026-12-01",
+    "monthUsed": 16,
+    "day": "2026-12-02",
     "dayUsed": 8,
     "monthlyLimit": 230,
     "dailyLimit": 8,
-    "updatedAt": "2026-12-01T04:18:13.448Z"
+    "updatedAt": "2026-12-02T18:16:58.400Z"
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-01T22:51:16.099Z",
+    "checkedAt": "2026-12-02T18:15:41.188Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -212,8 +212,8 @@
   },
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
-    "evidence-fallback": 431,
-    "duckduckgo+autocomplete": 110,
+    "evidence-fallback": 439,
+    "duckduckgo+autocomplete": 106,
     "serper+autocomplete": 246
   },
   "serperConfigured": false,
@@ -231,7 +231,7 @@
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -243,16 +243,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 2155,
-    "wiki": 252,
-    "pending": 593
+    "online": 2147,
+    "wiki": 258,
+    "pending": 595
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 0,
     "watch": 2,
-    "weak": 250
+    "weak": 256
   },
   "serperVerification": {
     "rushMode": true,
@@ -265,7 +265,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 89,
+    "queueSize": 90,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -275,33 +275,38 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-01T22:52:13.035Z"
+    "ranAt": "2026-12-02T18:16:40.883Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2217,
-    "eligibleCount": 3,
-    "queueSize": 3,
-    "verified": 3,
+    "pendingCount": 2218,
+    "eligibleCount": 8,
+    "queueSize": 8,
+    "verified": 8,
     "channelVerified": {
       "online": 1,
-      "wiki": 2,
+      "wiki": 7,
       "pending": 0
     },
     "fastRecalculated": {
       "pass": 1,
-      "watch": 1,
-      "weak": 1,
+      "watch": 5,
+      "weak": 2,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Vesper Survival Mod",
-      "GrimKeep",
-      "Queen's Domain"
+      "Stack Tower",
+      "KILLDOZER SIMULATOR",
+      "SCRAPSCRAP",
+      "Figure Drawing Garden",
+      "Cranked",
+      "CRYMELIGHT",
+      "Hela: of Mice & Magic",
+      "Sardoinky"
     ],
-    "ranAt": "2026-12-01T22:52:13.855Z"
+    "ranAt": "2026-12-02T18:16:41.713Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -323,10 +328,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-01T22:52:15.085Z"
+    "ranAt": "2026-12-02T18:16:42.949Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-01T22:52:15.277Z",
+    "checkedAt": "2026-12-02T18:16:43.143Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 1,
     "workingKeys": 1,
@@ -363,7 +368,7 @@
         "planSearchesLeft": 175,
         "totalSearchesLeft": 175,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-01T22:52:15.277Z",
+        "checkedAt": "2026-12-02T18:16:43.142Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -399,7 +404,7 @@
   },
   "channelOpportunityCounts": {
     "online": {
-      "validated": 340,
+      "validated": 342,
       "rising": 0,
       "recommended": 0
     },
@@ -417,31 +422,40 @@
   "serpApiQuotaFill": {
     "enabled": true,
     "configuredSlots": 1,
-    "remainingAtStart": 0,
-    "queueSize": 0,
-    "verified": 0,
+    "remainingAtStart": 8,
+    "queueSize": 358,
+    "verified": 8,
     "errors": 0,
-    "quotaStopped": false,
+    "quotaStopped": true,
     "tierCounts": {
-      "strong": 0,
+      "strong": 8,
       "secondary": 0,
       "strategic": 0
     },
     "channelVerified": {
-      "online": 0,
+      "online": 8,
       "wiki": 0,
       "pending": 0
     },
     "pendingByTier": {
-      "strong": 168,
-      "secondary": 151,
-      "strategic": 32
+      "strong": 161,
+      "secondary": 155,
+      "strategic": 34
     },
     "pendingByChannel": {
-      "online": 292,
-      "wiki": 59
+      "online": 285,
+      "wiki": 65
     },
-    "verifiedNames": [],
+    "verifiedNames": [
+      "Vesper Survival Mod",
+      "Haaland Coloring Book",
+      "Street Fist",
+      "Color Mosaic",
+      "Bike Hill 3D",
+      "Dino Mosaic: Build an Era",
+      "Crush Hour",
+      "Bucket Sort 3D"
+    ],
     "caps": {
       "online": 999,
       "wiki": 999,
@@ -453,39 +467,39 @@
         "envName": "SERPAPI_API_KEY",
         "ok": true,
         "error": null,
-        "verified": 0,
+        "verified": 8,
         "channelVerified": {
-          "online": 0,
+          "online": 8,
           "wiki": 0,
           "pending": 0
         },
         "errors": 0,
-        "quotaStopped": false
+        "quotaStopped": true
       }
     },
-    "ranAt": "2026-12-01T22:52:15.991Z"
+    "ranAt": "2026-12-02T18:17:01.815Z"
   },
   "serpApiConfiguredSlots": 1,
   "serpApiPoolUsage": {
     "enabled": true,
     "configuredSlots": 1,
     "month": "2026-12",
-    "monthUsed": 8,
-    "day": "2026-12-01",
+    "monthUsed": 16,
+    "day": "2026-12-02",
     "dayUsed": 8,
     "monthlyLimit": 230,
     "dailyLimit": 8,
     "accounts": {
       "1": {
         "envName": "SERPAPI_API_KEY",
-        "monthUsed": 8,
+        "monthUsed": 16,
         "dayUsed": 8,
         "monthlyLimit": 230,
         "dailyLimit": 8,
-        "updatedAt": "2026-12-01T04:18:13.448Z"
+        "updatedAt": "2026-12-02T18:16:58.400Z"
       }
     },
-    "updatedAt": "2026-12-01T22:52:16.040Z"
+    "updatedAt": "2026-12-02T18:17:01.864Z"
   },
   "searchApiConfigured": false,
   "searchApiTrendsUsage": {
@@ -518,16 +532,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 292,
-      "wiki": 59
+      "online": 285,
+      "wiki": 65
     },
     "pendingByTier": {
-      "strong": 168,
-      "secondary": 151,
-      "strategic": 32
+      "strong": 161,
+      "secondary": 155,
+      "strategic": 34
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-01T22:52:16.667Z"
+    "ranAt": "2026-12-02T18:17:02.513Z"
   }
 }
