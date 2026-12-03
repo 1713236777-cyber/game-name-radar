@@ -1,62 +1,63 @@
 {
-  "generatedAt": "2026-12-02T18:16:41.169Z",
+  "generatedAt": "2026-12-03T19:41:15.964Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2218,
+  "pendingSeo": 2216,
   "channelCounts": {
-    "pending": 497,
-    "online": 1703,
-    "wiki": 18
+    "pending": 500,
+    "online": 1687,
+    "wiki": 29
   },
   "fastClassCounts": {
-    "pending:pending": 497,
-    "online:pending": 1703,
-    "wiki:pending": 18
+    "pending:pending": 500,
+    "online:pending": 1687,
+    "wiki:pending": 29
   },
   "strategicCounts": {
-    "pending:0": 495,
+    "pending:0": 498,
     "online:3": 7,
     "online:2": 624,
     "wiki:0": 2,
-    "online:1": 1072,
-    "wiki:1": 16,
+    "online:1": 1056,
+    "wiki:2": 1,
+    "wiki:1": 26,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1655
+      "count": 1637
     },
     {
       "id": "itch-newest-web",
-      "count": 1639
+      "count": 1622
     },
     {
       "id": "itch-new-feed",
-      "count": 1583
+      "count": 1565
     },
     {
       "id": "itch-new-popular-web",
-      "count": 610
+      "count": 611
     },
     {
       "id": "itch-popular",
-      "count": 610
+      "count": 611
     },
     {
       "id": "trends-rising-7d",
-      "count": 371
+      "count": 375
     },
     {
       "id": "trends-rising-30d",
-      "count": 224
+      "count": 225
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 168
+      "count": 170
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 148
+      "count": 149
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -64,11 +65,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 65
+      "count": 66
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 62
+      "count": 63
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -76,11 +77,15 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 40
+      "count": 42
     },
     {
       "id": "steam-new",
-      "count": 40
+      "count": 42
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 37
     },
     {
       "id": "newgrounds-latest",
@@ -99,20 +104,16 @@
       "count": 27
     },
     {
-      "id": "steam-popular-new",
-      "count": 26
-    },
-    {
       "id": "itch-featured-feed",
-      "count": 23
+      "count": 24
     },
     {
       "id": "itch-featured",
-      "count": 23
+      "count": 24
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 6
     },
     {
       "id": "poki-new",
@@ -380,41 +381,24 @@
       ]
     },
     {
-      "name": "Tap — Pulse Workshop",
+      "name": "Gridbound",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "NACRE",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
+      "discoveryScore": 18,
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
       "strategicCount": 2,
-      "sourceCount": 5,
+      "sourceCount": 7,
       "sourceIds": [
         "itch-newest-web",
         "itch-new",
         "itch-new-feed",
         "itch-new-popular-web",
-        "itch-popular"
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
       ]
     },
     {
@@ -754,6 +738,62 @@
       ]
     },
     {
+      "name": "The Wormchelor: A Dating Show for Worms",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 8,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
+      ]
+    },
+    {
+      "name": "Tap — Pulse Workshop",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "NACRE",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "Of The World",
       "channel": "online",
       "fastClass": "pending",
@@ -1081,44 +1121,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Kitty Timber Gunner",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Dig to the Core",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [

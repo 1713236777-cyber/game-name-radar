@@ -1,23 +1,23 @@
 {
-  "scannedAt": "2026-12-02T18:15:42.245Z",
+  "scannedAt": "2026-12-03T19:40:16.602Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 300,
+  "totalAdded": 334,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 35
+      "added": 36
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 16
+      "added": 15
     },
     {
       "ok": true,
@@ -31,14 +31,14 @@
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
       "total": 10,
-      "added": 0
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 2
+      "added": 35
     },
     {
       "ok": true,
@@ -73,21 +73,21 @@
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 9
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
-      "total": 140,
-      "added": 1
+      "total": 141,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 53
+      "added": 48
     },
     {
       "ok": false,
@@ -106,36 +106,36 @@
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 10,
-      "added": 3
+      "total": 9,
+      "added": 6
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 15,
-      "added": 6
+      "total": 14,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 10,
+      "total": 9,
       "added": 7
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 17,
+      "total": 16,
       "added": 7
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 6,
-      "added": 4
+      "total": 12,
+      "added": 7
     },
     {
       "ok": true,
@@ -148,9 +148,9 @@
   "seoVerified": 25,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 359,
+  "fastPassedCount": 354,
   "fastWatchCount": 218,
-  "fastRejectedCount": 205,
+  "fastRejectedCount": 212,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -162,9 +162,9 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 599,
-  "trendEligibleCount": 236,
-  "trendPendingCount": 236,
+  "seoPassedCount": 603,
+  "trendEligibleCount": 233,
+  "trendPendingCount": 233,
   "trendValidatedCount": 401,
   "risingCount": 3,
   "globalRisingCount": 0,
@@ -172,9 +172,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 1,
-    "watch": 509,
+    "watch": 505,
     "reject": 0,
-    "pending": 2490,
+    "pending": 2494,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -185,16 +185,16 @@
   "serpApiUsage": {
     "enabled": true,
     "month": "2026-12",
-    "monthUsed": 16,
-    "day": "2026-12-02",
+    "monthUsed": 24,
+    "day": "2026-12-03",
     "dayUsed": 8,
     "monthlyLimit": 230,
     "dailyLimit": 8,
-    "updatedAt": "2026-12-02T18:16:58.400Z"
+    "updatedAt": "2026-12-03T19:41:59.633Z"
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-02T18:15:41.188Z",
+    "checkedAt": "2026-12-03T19:40:15.544Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -212,8 +212,8 @@
   },
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
-    "evidence-fallback": 439,
-    "duckduckgo+autocomplete": 106,
+    "evidence-fallback": 446,
+    "duckduckgo+autocomplete": 100,
     "serper+autocomplete": 246
   },
   "serperConfigured": false,
@@ -231,7 +231,7 @@
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -243,16 +243,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 2147,
-    "wiki": 258,
-    "pending": 595
+    "online": 2132,
+    "wiki": 276,
+    "pending": 592
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 0,
     "watch": 2,
-    "weak": 256
+    "weak": 274
   },
   "serperVerification": {
     "rushMode": true,
@@ -275,38 +275,37 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-02T18:16:40.883Z"
+    "ranAt": "2026-12-03T19:41:15.653Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2218,
-    "eligibleCount": 8,
-    "queueSize": 8,
-    "verified": 8,
+    "pendingCount": 2216,
+    "eligibleCount": 7,
+    "queueSize": 7,
+    "verified": 7,
     "channelVerified": {
-      "online": 1,
+      "online": 0,
       "wiki": 7,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 1,
-      "watch": 5,
-      "weak": 2,
+      "pass": 0,
+      "watch": 1,
+      "weak": 6,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Stack Tower",
-      "KILLDOZER SIMULATOR",
-      "SCRAPSCRAP",
-      "Figure Drawing Garden",
-      "Cranked",
-      "CRYMELIGHT",
-      "Hela: of Mice & Magic",
-      "Sardoinky"
+      "Corner Cutters",
+      "Blind Descent",
+      "Barotrauma - Home & Harbor Expansion",
+      "Book Nook",
+      "Roll for Order: Sort Every Set!",
+      "Keyframes",
+      "Clear the Snow"
     ],
-    "ranAt": "2026-12-02T18:16:41.713Z"
+    "ranAt": "2026-12-03T19:41:16.480Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -328,16 +327,16 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-02T18:16:42.949Z"
+    "ranAt": "2026-12-03T19:41:17.708Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-02T18:16:43.143Z",
+    "checkedAt": "2026-12-03T19:41:17.934Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 1,
     "workingKeys": 1,
     "uniqueAccountCount": 1,
     "duplicateKeyGroups": [],
-    "totalIndependentSearchesLeft": 175,
+    "totalIndependentSearchesLeft": 166,
     "accounts": [
       {
         "accountFingerprint": "9b5f127ff61a",
@@ -346,8 +345,8 @@
         ],
         "planName": "Free Plan",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 75,
-        "totalSearchesLeft": 175,
+        "thisMonthUsage": 84,
+        "totalSearchesLeft": 166,
         "renewalDate": "2026-12-04"
       }
     ],
@@ -364,11 +363,11 @@
         "planMonthlyPrice": 0,
         "renewalDate": "2026-12-04",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 75,
-        "planSearchesLeft": 175,
-        "totalSearchesLeft": 175,
+        "thisMonthUsage": 84,
+        "planSearchesLeft": 166,
+        "totalSearchesLeft": 166,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-02T18:16:43.142Z",
+        "checkedAt": "2026-12-03T19:41:17.934Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -423,7 +422,7 @@
     "enabled": true,
     "configuredSlots": 1,
     "remainingAtStart": 8,
-    "queueSize": 358,
+    "queueSize": 356,
     "verified": 8,
     "errors": 0,
     "quotaStopped": true,
@@ -438,23 +437,23 @@
       "pending": 0
     },
     "pendingByTier": {
-      "strong": 161,
-      "secondary": 155,
-      "strategic": 34
+      "strong": 153,
+      "secondary": 151,
+      "strategic": 44
     },
     "pendingByChannel": {
-      "online": 285,
-      "wiki": 65
+      "online": 277,
+      "wiki": 71
     },
     "verifiedNames": [
-      "Vesper Survival Mod",
-      "Haaland Coloring Book",
-      "Street Fist",
-      "Color Mosaic",
-      "Bike Hill 3D",
-      "Dino Mosaic: Build an Era",
-      "Crush Hour",
-      "Bucket Sort 3D"
+      "Dumplings: Who Will You Get?",
+      "Pinpoint Globe",
+      "Brush Cat Challenge",
+      "Mystery Dumpling Squishy Slime",
+      "Yenemy",
+      "Tile Family: Match Puzzle",
+      "Airbiker",
+      "Rainbow's Doctor"
     ],
     "caps": {
       "online": 999,
@@ -477,29 +476,29 @@
         "quotaStopped": true
       }
     },
-    "ranAt": "2026-12-02T18:17:01.815Z"
+    "ranAt": "2026-12-03T19:42:02.490Z"
   },
   "serpApiConfiguredSlots": 1,
   "serpApiPoolUsage": {
     "enabled": true,
     "configuredSlots": 1,
     "month": "2026-12",
-    "monthUsed": 16,
-    "day": "2026-12-02",
+    "monthUsed": 24,
+    "day": "2026-12-03",
     "dayUsed": 8,
     "monthlyLimit": 230,
     "dailyLimit": 8,
     "accounts": {
       "1": {
         "envName": "SERPAPI_API_KEY",
-        "monthUsed": 16,
+        "monthUsed": 24,
         "dayUsed": 8,
         "monthlyLimit": 230,
         "dailyLimit": 8,
-        "updatedAt": "2026-12-02T18:16:58.400Z"
+        "updatedAt": "2026-12-03T19:41:59.633Z"
       }
     },
-    "updatedAt": "2026-12-02T18:17:01.864Z"
+    "updatedAt": "2026-12-03T19:42:02.536Z"
   },
   "searchApiConfigured": false,
   "searchApiTrendsUsage": {
@@ -532,16 +531,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 285,
-      "wiki": 65
+      "online": 277,
+      "wiki": 71
     },
     "pendingByTier": {
-      "strong": 161,
-      "secondary": 155,
-      "strategic": 34
+      "strong": 153,
+      "secondary": 151,
+      "strategic": 44
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-02T18:17:02.513Z"
+    "ranAt": "2026-12-03T19:42:03.159Z"
   }
 }
