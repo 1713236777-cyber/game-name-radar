@@ -1,59 +1,58 @@
 {
-  "generatedAt": "2026-12-03T19:41:15.964Z",
+  "generatedAt": "2026-12-04T10:00:52.140Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2216,
+  "pendingSeo": 2215,
   "channelCounts": {
-    "pending": 500,
-    "online": 1687,
-    "wiki": 29
+    "pending": 495,
+    "online": 1697,
+    "wiki": 23
   },
   "fastClassCounts": {
-    "pending:pending": 500,
-    "online:pending": 1687,
-    "wiki:pending": 29
+    "pending:pending": 495,
+    "online:pending": 1697,
+    "wiki:pending": 23
   },
   "strategicCounts": {
-    "pending:0": 498,
+    "pending:0": 492,
     "online:3": 7,
-    "online:2": 624,
+    "online:2": 626,
     "wiki:0": 2,
-    "online:1": 1056,
-    "wiki:2": 1,
-    "wiki:1": 26,
-    "pending:1": 2
+    "online:1": 1064,
+    "wiki:1": 21,
+    "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1637
+      "count": 1646
     },
     {
       "id": "itch-newest-web",
-      "count": 1622
+      "count": 1631
     },
     {
       "id": "itch-new-feed",
-      "count": 1565
+      "count": 1574
     },
     {
       "id": "itch-new-popular-web",
-      "count": 611
+      "count": 612
     },
     {
       "id": "itch-popular",
-      "count": 611
+      "count": 612
     },
     {
       "id": "trends-rising-7d",
-      "count": 375
+      "count": 369
     },
     {
       "id": "trends-rising-30d",
-      "count": 225
+      "count": 219
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 170
+      "count": 167
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -61,31 +60,31 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 124
-    },
-    {
-      "id": "trends-rising-7d-itch-io",
-      "count": 66
+      "count": 122
     },
     {
       "id": "trends-rising-30d-indie-game",
       "count": 63
     },
     {
-      "id": "trends-rising-30d-itch-io",
-      "count": 44
+      "id": "trends-rising-7d-itch-io",
+      "count": 61
     },
     {
       "id": "steam-latest-indie",
-      "count": 42
+      "count": 41
     },
     {
       "id": "steam-new",
-      "count": 42
+      "count": 41
+    },
+    {
+      "id": "trends-rising-30d-itch-io",
+      "count": 39
     },
     {
       "id": "steam-popular-new",
-      "count": 37
+      "count": 31
     },
     {
       "id": "newgrounds-latest",
@@ -105,15 +104,15 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 24
+      "count": 25
     },
     {
       "id": "itch-featured",
-      "count": 24
+      "count": 25
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 7
     },
     {
       "id": "poki-new",
@@ -124,12 +123,12 @@
       "count": 3
     },
     {
-      "id": "lagged-new",
+      "id": "crazygames-new",
       "count": 2
     },
     {
-      "id": "crazygames-new",
-      "count": 1
+      "id": "lagged-new",
+      "count": 2
     }
   ],
   "samples": [
@@ -756,6 +755,25 @@
       ]
     },
     {
+      "name": "Just Add Lava",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "Tap — Pulse Workshop",
       "channel": "online",
       "fastClass": "pending",
@@ -1108,25 +1126,6 @@
       "sourceIds": [
         "itch-featured-feed",
         "itch-featured",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "brainfrog",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
       ]
