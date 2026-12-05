@@ -1,46 +1,47 @@
 {
-  "generatedAt": "2026-12-04T19:09:17.511Z",
+  "generatedAt": "2026-12-05T01:51:01.150Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2208,
+  "pendingSeo": 2200,
   "channelCounts": {
-    "pending": 487,
-    "online": 1705,
-    "wiki": 16
+    "pending": 498,
+    "online": 1691,
+    "wiki": 11
   },
   "fastClassCounts": {
-    "pending:pending": 487,
-    "online:pending": 1705,
-    "wiki:pending": 16
+    "pending:pending": 498,
+    "online:pending": 1691,
+    "wiki:pending": 11
   },
   "strategicCounts": {
-    "pending:0": 484,
+    "pending:0": 495,
     "online:3": 7,
-    "online:2": 625,
+    "online:2": 626,
     "wiki:0": 2,
-    "online:1": 1073,
-    "wiki:1": 14,
+    "online:1": 1058,
+    "wiki:2": 2,
+    "wiki:1": 7,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1655
+      "count": 1641
     },
     {
       "id": "itch-newest-web",
-      "count": 1640
+      "count": 1626
     },
     {
       "id": "itch-new-feed",
-      "count": 1583
+      "count": 1569
     },
     {
       "id": "itch-new-popular-web",
-      "count": 612
+      "count": 613
     },
     {
       "id": "itch-popular",
-      "count": 612
+      "count": 613
     },
     {
       "id": "trends-rising-7d",
@@ -48,11 +49,11 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 210
+      "count": 217
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 166
+      "count": 163
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -64,23 +65,23 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 61
+      "count": 66
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 55
+      "count": 58
     },
     {
       "id": "steam-latest-indie",
-      "count": 41
+      "count": 43
     },
     {
       "id": "steam-new",
-      "count": 41
+      "count": 43
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 36
+      "count": 38
     },
     {
       "id": "newgrounds-latest",
@@ -108,7 +109,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 24
+      "count": 19
     },
     {
       "id": "y8-new",
@@ -398,6 +399,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "Rainy Corner",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1108,24 +1128,6 @@
         "itch-newest-web",
         "itch-new",
         "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Sleigh the Spire 🎄🎁",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-featured-feed",
-        "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
       ]
