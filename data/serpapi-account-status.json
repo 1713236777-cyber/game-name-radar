@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T19:00:07.306Z",
+  "checkedAt": "2026-12-06T00:59:50.804Z",
   "accountApiConsumesSearchCredits": false,
   "configuredKeys": 1,
   "workingKeys": 1,
@@ -36,7 +36,7 @@
       "planSearchesLeft": 234,
       "totalSearchesLeft": 234,
       "rateLimitPerHour": 250,
-      "checkedAt": "2026-12-05T19:00:07.305Z",
+      "checkedAt": "2026-12-06T00:59:50.803Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },
