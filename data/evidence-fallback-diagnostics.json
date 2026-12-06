@@ -1,118 +1,119 @@
 {
-  "generatedAt": "2026-12-06T09:00:54.316Z",
+  "generatedAt": "2026-12-06T17:56:32.342Z",
   "totalCandidates": 3000,
   "pendingSeo": 2199,
   "channelCounts": {
-    "pending": 459,
-    "online": 1732,
-    "wiki": 8
+    "pending": 443,
+    "online": 1746,
+    "wiki": 10
   },
   "fastClassCounts": {
-    "pending:pending": 459,
-    "online:pending": 1732,
-    "wiki:pending": 8
+    "pending:pending": 443,
+    "online:pending": 1746,
+    "wiki:pending": 10
   },
   "strategicCounts": {
-    "pending:0": 450,
+    "pending:0": 437,
     "online:3": 7,
     "online:2": 628,
     "wiki:0": 2,
-    "online:1": 1097,
+    "online:1": 1111,
+    "wiki:2": 2,
     "wiki:1": 6,
-    "pending:1": 9
+    "pending:1": 6
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1673
+      "count": 1691
     },
     {
       "id": "itch-newest-web",
-      "count": 1658
+      "count": 1676
     },
     {
       "id": "itch-new-feed",
-      "count": 1601
+      "count": 1619
     },
     {
       "id": "itch-new-popular-web",
-      "count": 618
+      "count": 614
     },
     {
       "id": "itch-popular",
-      "count": 618
+      "count": 614
     },
     {
       "id": "trends-rising-7d",
-      "count": 305
+      "count": 287
     },
     {
       "id": "trends-rising-30d",
-      "count": 163
+      "count": 151
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 129
+      "count": 127
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 126
+      "count": 112
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 84
+      "count": 82
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 56
-    },
-    {
-      "id": "trends-rising-30d-indie-game",
-      "count": 49
+      "count": 53
     },
     {
       "id": "steam-latest-indie",
-      "count": 41
+      "count": 43
     },
     {
       "id": "steam-new",
-      "count": 41
+      "count": 43
+    },
+    {
+      "id": "trends-rising-30d-indie-game",
+      "count": 40
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 32
-    },
-    {
-      "id": "newgrounds-top",
-      "count": 32
-    },
-    {
-      "id": "itch-featured-feed",
       "count": 31
     },
     {
-      "id": "itch-featured",
+      "id": "newgrounds-top",
       "count": 31
     },
     {
       "id": "newgrounds-latest",
-      "count": 31
-    },
-    {
-      "id": "newgrounds-new",
-      "count": 31
-    },
-    {
-      "id": "trends-rising-30d-itch-io",
       "count": 30
     },
     {
+      "id": "newgrounds-new",
+      "count": 30
+    },
+    {
+      "id": "trends-rising-30d-itch-io",
+      "count": 29
+    },
+    {
+      "id": "itch-featured-feed",
+      "count": 28
+    },
+    {
+      "id": "itch-featured",
+      "count": 28
+    },
+    {
       "id": "steam-popular-new",
-      "count": 16
+      "count": 18
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 7
     },
     {
       "id": "poki-new",
@@ -124,7 +125,7 @@
     },
     {
       "id": "lagged-new",
-      "count": 2
+      "count": 3
     },
     {
       "id": "crazygames-new",
@@ -775,24 +776,6 @@
       ]
     },
     {
-      "name": "The Wormchelor: A Dating Show for Worms",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 8,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured"
-      ]
-    },
-    {
       "name": "Just Add Lava",
       "channel": "online",
       "fastClass": "pending",
@@ -1121,6 +1104,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "dress up fangame",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 12,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
