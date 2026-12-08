@@ -1,55 +1,54 @@
 {
-  "generatedAt": "2026-12-08T08:16:20.926Z",
+  "generatedAt": "2026-12-08T20:35:03.539Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2197,
+  "pendingSeo": 2194,
   "channelCounts": {
-    "online": 1733,
-    "pending": 452,
-    "wiki": 12
+    "pending": 453,
+    "online": 1727,
+    "wiki": 14
   },
   "fastClassCounts": {
-    "online:pending": 1733,
-    "pending:pending": 452,
-    "wiki:pending": 12
+    "pending:pending": 453,
+    "online:pending": 1727,
+    "wiki:pending": 14
   },
   "strategicCounts": {
-    "online:2": 626,
+    "pending:0": 451,
+    "online:2": 628,
+    "wiki:1": 13,
     "online:3": 1,
-    "online:1": 1106,
-    "pending:0": 450,
-    "wiki:1": 10,
+    "online:1": 1098,
     "pending:1": 2,
-    "wiki:2": 1,
     "wiki:0": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1681
+      "count": 1674
     },
     {
       "id": "itch-newest-web",
-      "count": 1668
+      "count": 1661
     },
     {
       "id": "itch-new-feed",
-      "count": 1611
+      "count": 1604
     },
     {
       "id": "itch-new-popular-web",
-      "count": 607
+      "count": 608
     },
     {
       "id": "itch-popular",
-      "count": 607
+      "count": 608
     },
     {
       "id": "trends-rising-7d",
-      "count": 287
+      "count": 288
     },
     {
       "id": "trends-rising-30d",
-      "count": 161
+      "count": 165
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -57,19 +56,19 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 109
+      "count": 112
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 87
+      "count": 85
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 51
+      "count": 49
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 45
+      "count": 48
     },
     {
       "id": "steam-latest-indie",
@@ -81,7 +80,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 30
+      "count": 33
     },
     {
       "id": "newgrounds-latest",
@@ -101,7 +100,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 21
+      "count": 22
     },
     {
       "id": "itch-featured-feed",
@@ -113,15 +112,15 @@
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 7
+    },
+    {
+      "id": "lagged-new",
+      "count": 4
     },
     {
       "id": "poki-new",
       "count": 4
-    },
-    {
-      "id": "lagged-new",
-      "count": 3
     },
     {
       "id": "steam-top-wishlist",
@@ -234,25 +233,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Hand out the handouts/プリントを配れ",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -610,6 +590,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "Hand out the handouts/プリントを配れ",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
