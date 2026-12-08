@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-07T22:56:50.051Z",
+  "generatedAt": "2026-12-08T08:16:20.926Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2199,
+  "pendingSeo": 2197,
   "channelCounts": {
-    "pending": 444,
-    "online": 1748,
-    "wiki": 7
+    "online": 1733,
+    "pending": 452,
+    "wiki": 12
   },
   "fastClassCounts": {
-    "pending:pending": 444,
-    "online:pending": 1748,
-    "wiki:pending": 7
+    "online:pending": 1733,
+    "pending:pending": 452,
+    "wiki:pending": 12
   },
   "strategicCounts": {
-    "pending:0": 442,
-    "online:2": 629,
+    "online:2": 626,
     "online:3": 1,
-    "online:1": 1118,
-    "wiki:2": 1,
-    "wiki:1": 5,
+    "online:1": 1106,
+    "pending:0": 450,
+    "wiki:1": 10,
     "pending:1": 2,
+    "wiki:2": 1,
     "wiki:0": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1694
+      "count": 1681
     },
     {
       "id": "itch-newest-web",
-      "count": 1680
+      "count": 1668
     },
     {
       "id": "itch-new-feed",
-      "count": 1624
+      "count": 1611
     },
     {
       "id": "itch-new-popular-web",
-      "count": 608
+      "count": 607
     },
     {
       "id": "itch-popular",
-      "count": 608
+      "count": 607
     },
     {
       "id": "trends-rising-7d",
-      "count": 283
+      "count": 287
     },
     {
       "id": "trends-rising-30d",
-      "count": 158
+      "count": 161
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 127
+      "count": 129
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 106
+      "count": 109
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 85
+      "count": 87
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 52
+      "count": 51
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -80,16 +80,16 @@
       "count": 42
     },
     {
+      "id": "trends-rising-30d-itch-io",
+      "count": 30
+    },
+    {
       "id": "newgrounds-latest",
       "count": 30
     },
     {
       "id": "newgrounds-new",
       "count": 30
-    },
-    {
-      "id": "trends-rising-30d-itch-io",
-      "count": 29
     },
     {
       "id": "newgrounds-daily-top",
@@ -100,28 +100,28 @@
       "count": 27
     },
     {
+      "id": "steam-popular-new",
+      "count": 21
+    },
+    {
       "id": "itch-featured-feed",
-      "count": 18
+      "count": 17
     },
     {
       "id": "itch-featured",
-      "count": 18
-    },
-    {
-      "id": "steam-popular-new",
-      "count": 16
+      "count": 17
     },
     {
       "id": "y8-new",
-      "count": 7
-    },
-    {
-      "id": "lagged-new",
-      "count": 5
+      "count": 6
     },
     {
       "id": "poki-new",
       "count": 4
+    },
+    {
+      "id": "lagged-new",
+      "count": 3
     },
     {
       "id": "steam-top-wishlist",
@@ -129,7 +129,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 2
+      "count": 1
     }
   ],
   "samples": [
@@ -174,26 +174,6 @@
         "steam-latest-indie",
         "steam-new",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Swamp and Luig",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 6,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-new-feed",
-        "itch-new",
-        "itch-featured-feed",
-        "itch-featured"
       ]
     },
     {
@@ -1112,6 +1092,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "smoke and mirrors tester",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
