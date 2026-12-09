@@ -1,50 +1,49 @@
 {
-  "generatedAt": "2026-12-09T05:07:34.133Z",
+  "generatedAt": "2026-12-09T19:00:41.155Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2194,
+  "pendingSeo": 2186,
   "channelCounts": {
-    "online": 1737,
-    "pending": 445,
-    "wiki": 12
+    "online": 1741,
+    "pending": 436,
+    "wiki": 9
   },
   "fastClassCounts": {
-    "online:pending": 1737,
-    "pending:pending": 445,
-    "wiki:pending": 12
+    "online:pending": 1741,
+    "pending:pending": 436,
+    "wiki:pending": 9
   },
   "strategicCounts": {
-    "online:1": 1112,
-    "online:2": 625,
-    "pending:0": 443,
-    "wiki:2": 1,
-    "wiki:1": 10,
-    "pending:1": 2,
+    "online:2": 623,
+    "online:1": 1118,
+    "pending:0": 430,
+    "wiki:1": 8,
+    "pending:1": 6,
     "wiki:0": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1681
+      "count": 1690
     },
     {
       "id": "itch-newest-web",
-      "count": 1670
+      "count": 1679
     },
     {
       "id": "itch-new-feed",
-      "count": 1611
+      "count": 1620
     },
     {
       "id": "itch-new-popular-web",
-      "count": 601
+      "count": 597
     },
     {
       "id": "itch-popular",
-      "count": 601
+      "count": 597
     },
     {
       "id": "trends-rising-7d",
-      "count": 280
+      "count": 267
     },
     {
       "id": "trends-rising-30d",
@@ -52,31 +51,31 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 129
+      "count": 118
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 105
+      "count": 106
     },
     {
       "id": "trends-rising-30d-horror-game",
       "count": 87
     },
     {
-      "id": "trends-rising-7d-itch-io",
-      "count": 46
+      "id": "trends-rising-30d-indie-game",
+      "count": 44
     },
     {
-      "id": "trends-rising-30d-indie-game",
-      "count": 45
+      "id": "trends-rising-7d-itch-io",
+      "count": 43
     },
     {
       "id": "steam-latest-indie",
-      "count": 41
+      "count": 40
     },
     {
       "id": "steam-new",
-      "count": 41
+      "count": 40
     },
     {
       "id": "newgrounds-latest",
@@ -96,23 +95,23 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 30
+      "count": 31
     },
     {
       "id": "steam-popular-new",
-      "count": 17
+      "count": 14
     },
     {
       "id": "itch-featured-feed",
-      "count": 14
+      "count": 13
     },
     {
       "id": "itch-featured",
-      "count": 14
+      "count": 13
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 8
     },
     {
       "id": "poki-new",
@@ -132,6 +131,25 @@
     }
   ],
   "samples": [
+    {
+      "name": "✨ Foxes: Heads & Tails✨",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
     {
       "name": "Trolley Problem Is Not Problem",
       "channel": "online",
@@ -771,24 +789,6 @@
         "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "Idlecraft",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured"
       ]
     },
     {
