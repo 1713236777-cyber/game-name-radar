@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-08T20:35:03.539Z",
+  "generatedAt": "2026-12-09T05:07:34.133Z",
   "totalCandidates": 3000,
   "pendingSeo": 2194,
   "channelCounts": {
-    "pending": 453,
-    "online": 1727,
-    "wiki": 14
+    "online": 1737,
+    "pending": 445,
+    "wiki": 12
   },
   "fastClassCounts": {
-    "pending:pending": 453,
-    "online:pending": 1727,
-    "wiki:pending": 14
+    "online:pending": 1737,
+    "pending:pending": 445,
+    "wiki:pending": 12
   },
   "strategicCounts": {
-    "pending:0": 451,
-    "online:2": 628,
-    "wiki:1": 13,
-    "online:3": 1,
-    "online:1": 1098,
+    "online:1": 1112,
+    "online:2": 625,
+    "pending:0": 443,
+    "wiki:2": 1,
+    "wiki:1": 10,
     "pending:1": 2,
     "wiki:0": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1674
+      "count": 1681
     },
     {
       "id": "itch-newest-web",
-      "count": 1661
+      "count": 1670
     },
     {
       "id": "itch-new-feed",
-      "count": 1604
+      "count": 1611
     },
     {
       "id": "itch-new-popular-web",
-      "count": 608
+      "count": 601
     },
     {
       "id": "itch-popular",
-      "count": 608
+      "count": 601
     },
     {
       "id": "trends-rising-7d",
-      "count": 288
+      "count": 280
     },
     {
       "id": "trends-rising-30d",
-      "count": 165
+      "count": 161
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,71 +56,71 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 112
+      "count": 105
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 85
+      "count": 87
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 49
+      "count": 46
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 48
+      "count": 45
     },
     {
       "id": "steam-latest-indie",
-      "count": 42
+      "count": 41
     },
     {
       "id": "steam-new",
-      "count": 42
-    },
-    {
-      "id": "trends-rising-30d-itch-io",
-      "count": 33
+      "count": 41
     },
     {
       "id": "newgrounds-latest",
-      "count": 30
+      "count": 34
     },
     {
       "id": "newgrounds-new",
-      "count": 30
+      "count": 34
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 27
+      "count": 31
     },
     {
       "id": "newgrounds-top",
-      "count": 27
+      "count": 31
+    },
+    {
+      "id": "trends-rising-30d-itch-io",
+      "count": 30
     },
     {
       "id": "steam-popular-new",
-      "count": 22
+      "count": 17
     },
     {
       "id": "itch-featured-feed",
-      "count": 17
+      "count": 14
     },
     {
       "id": "itch-featured",
-      "count": 17
+      "count": 14
     },
     {
       "id": "y8-new",
-      "count": 7
-    },
-    {
-      "id": "lagged-new",
-      "count": 4
+      "count": 6
     },
     {
       "id": "poki-new",
       "count": 4
+    },
+    {
+      "id": "lagged-new",
+      "count": 3
     },
     {
       "id": "steam-top-wishlist",
@@ -132,109 +132,6 @@
     }
   ],
   "samples": [
-    {
-      "name": "The Snake That Eats Puzzle Game Mechanics",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 18,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 8,
-      "strategicCount": 3,
-      "sourceCount": 7,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-featured-feed",
-        "itch-featured",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "A Thousand Cloys",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 8,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "steam-latest-indie",
-        "steam-new",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Dungeonbound",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 6,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Graveyard Orbit",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 6,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Internet Cafe 98",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 6,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-new-feed",
-        "itch-new",
-        "itch-newest-web",
-        "steam-popular-new"
-      ]
-    },
     {
       "name": "Trolley Problem Is Not Problem",
       "channel": "online",
@@ -858,24 +755,6 @@
       ]
     },
     {
-      "name": "[FULL] DECOGEAR DIMENSIONS",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured"
-      ]
-    },
-    {
       "name": "Incremental Fortress",
       "channel": "online",
       "fastClass": "pending",
@@ -1103,6 +982,118 @@
     },
     {
       "name": "smoke and mirrors tester",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Debug the Monolith",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "WASH 'EM ALL",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Dungeonbound (In Development)",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
+      ]
+    },
+    {
+      "name": "NOSFER-A-TOOTH",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-featured-feed",
+        "itch-featured",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "MMC5Racing",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Abattlacus",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
